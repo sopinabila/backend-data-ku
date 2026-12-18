@@ -1,0 +1,29 @@
+{
+  "name": "absensi-siswa-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Backend aplikasi absensi siswa berbasis MySQL",
+  "type": "module",
+  "engines": {
+    "node": ">=24.15"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node scripts/dev.js",
+    "build": "vite build --config web/vite.config.js",
+    "db:init": "node scripts/init-db.js",
+    "db:check": "node scripts/init-db.js",
+    "verify:api": "node scripts/verify-api.js",
+    "check": "node scripts/init-db.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "mysql2": "^3.26.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}
